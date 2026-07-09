@@ -1,18 +1,40 @@
-# AI Weekly Article Workspace
+# AI週刊記事ワークスペース
 
-## Purpose
+## 目的
 
-This folder is the dedicated workspace for `AI週刊記事` so that article-specific rules do not spill into unrelated projects.
+このフォルダは、`AI週刊記事` 専用の作業場所です。
+記事ルール、Notion運用、図版方針を他Projectへ混ぜないために分離しています。
 
-## Use These Files Together
+## このフォルダで使う主なファイル
 
-- `C:\Users\sweet\codex-projects\docs\shared-writing-guidelines.md`
-- `C:\Users\sweet\codex-projects\ai-weekly-article\guide.md`
-- `C:\Users\sweet\codex-projects\ai-weekly-article\weekly-brief-template.md`
+- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\README.md`
+- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\guide.md`
+- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\weekly-brief-template.md`
+- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\weeks\`
 
-## Rule Boundary
+## 役割分担
 
-- Keep reusable writing principles in `docs/shared-writing-guidelines.md`.
-- Keep long-lived `AI週刊記事` structure, infographic, and Notion rules in this folder.
-- Keep topic-specific or week-specific execution notes in a weekly brief or memo inside this folder.
-- Do not promote one-week prompt tweaks into long-lived rules unless they stay useful across multiple weekly runs.
+- `README.md`
+  - 初見向けの入口
+  - この repo が何のためのものかを説明する
+- `guide.md`
+  - 長期で使う本体ルール
+  - 記事構成、文体、図版、Notion運用、主役選定ルールをまとめる
+- `weekly-brief-template.md`
+  - 毎週だけ使う一時メモの型
+- `weeks/`
+  - 週ごとのメモ、ドラフト、Notion用本文、最終版を置く
+
+## 境界ルール
+
+- 長期ルールは `guide.md` に残す
+- その週だけの判断は `weekly-brief` や `weeks/` 配下に残す
+- 一時的な比較軸や強調点を、すぐ長期ルールへ昇格させない
+- 他Projectの運用ルール、Git履歴、成果物と混ぜない
+
+## 作業時の基本
+
+- まず `guide.md` を基準にする
+- 週ごとの判断は `weekly-brief` で整理する
+- Notion用本文とインフォグラフィックは、記事本文を先に固めてから整える
+- 記事の目的は、初心者が「今週なにが大事か」を判断しやすくすること

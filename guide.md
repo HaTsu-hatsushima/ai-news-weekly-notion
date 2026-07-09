@@ -1,237 +1,342 @@
-# AI Weekly Article Guide
+# AI週刊記事ガイド
 
-## Scope
+## 1. このProjectの目的
 
-This guide is only for the `AI週刊記事` project. Keep weekly article structure, infographic direction, and Notion operation here instead of in workspace-wide rules.
+`AI週刊記事` は、AIに詳しくない読者でも毎週の重要ニュースを無理なく理解できるようにするための記事です。
 
-## Main Goal
+読者が読み終えたときに、
 
-Write for beginners so they can understand:
+- 今週どれが重要だったか
+- 何が新しい流れなのか
+- 日本でどう関係しそうか
+- 仕事や転職にどうつながるか
+- 何がまだ様子見なのか
 
-- what mattered this week
-- what is genuinely new
-- how Japan relates to it
-- what it may mean for work or job-change decisions
-- what is still wait-and-see
+を判断できる状態を目指します。
 
-## Article Build Order
+## 2. 想定読者
 
-When practical, build in this order:
+- AI界隈の専門家ではない初心者
+- 高校生でも読める分かりやすさを優先する
+- 英語は得意ではない前提
+- 短時間で重要ニュースだけをつかみたい
+- 日本での導入状況や、仕事へのつながりも知りたい
 
-1. `今週の核心`
-2. `30秒要約`
-3. `記事構成案`
-4. `本文`
-5. `見直し結果`
-6. `追加するとよい情報`
+## 3. 毎週の記事作成の基本順
 
-For the regular Tuesday workflow, the default same-day goal is to reach `本文たたき台` rather than stopping at `記事構成案`.
-That means a normal Tuesday run should aim to complete:
+原則として、次の順で進めます。
 
-1. `候補ニュース整理`
-2. `ベスト3決定`
-3. `今週の核心`
-4. `30秒要約`
-5. `記事構成案`
-6. `本文たたき台`
+1. 候補ニュース整理
+2. ベスト3選定
+3. 30秒要約
+4. 記事構成案
+5. 本文たたき台
+6. Notion掲載用整形
+7. 必要なインフォグラフィック作成
 
-Use Wednesday mainly for trimming,補強, wording adjustment, and infographic alignment rather than for first-draft discovery work.
+## 4. 火曜運用の基本ゴール
 
-Before writing, internally sort:
+通常の火曜日運用では、速報を追いすぎず、同日中に `本文たたき台` まで進めることを原則にします。
 
-- `今週の重要ポイント`
-- `読者が迷いやすい点`
-- when useful: `What / Who / When / Where / Why / How`
+火曜日の標準到達点は次です。
 
-## Article Structure
+1. 候補ニュース整理
+2. ベスト3選定
+3. 30秒要約
+4. 記事構成案
+5. 本文たたき台
 
-Keep the conclusion early. The opening and `30秒要約` should already let a busy reader grasp the week's big picture.
+水曜日は主に次を担当します。
 
-For each major topic, make sure the draft answers:
+- 不要部分の整理
+- 文体調整
+- 日本との関係や仕事との関係の補強
+- インフォグラフィックとの整合
+- 最終調整
 
-- what happened
-- why it matters
-- what may change
-- how it might relate to the reader
+## 5. 主役3本の選び方
 
-Keep separate sections, when relevant, for:
+主役3本は、`新しいか` だけで決めません。
+次の意味が読者に見えやすいものを優先します。
 
-- `日本での導入・活用ポイント`
-- `仕事・転職へのヒント`
+- 仕事への影響が分かる
+- 日本との関係が見える
+- 初心者でも「今週これが大事」と理解しやすい
+
+### 選定の優先順位
+
+1. 読者への意味
+2. 日本との関係
+3. 仕事・転職との関係
+4. 新しさ
+
+新しい発表でも、読者への意味が薄いなら主役にしないことがあります。
+
+## 6. 前週テーマを連続主役にするルール
+
+前週の主役テーマは、自動で今週も主役にはしません。
+基本は「今週なにが変わったか」を優先します。
+
+ただし、次の4項目のうち `2つ以上` を満たすなら、例外として連続主役にしてよいとします。
+
+- 一般ユーザー向けの大きな変化
+- 日本提供開始、または日本での進展
+- 価格変更
+- 仕事への影響がはっきりした変化
+
+### 連続主役にしない時の扱い
+
+条件を満たさない前週テーマは、次のどちらかへ回します。
+
+- 本文中の短い補足
 - `まだ様子見の話`
 
-## Weekly Topic Selection
+無理に主役3本へ入れません。
 
-- Choose the main 3 topics by meaning first, not by novelty alone.
-- A topic should be favored when it helps beginners understand at least one of these clearly:
-  - how it may affect work
-  - how it relates to Japan
-  - why a non-expert should care this week
-- A newer topic does not automatically outrank an older one if the newer topic has weak real-world meaning for readers.
-- When two topics feel similar in freshness, prefer the one with clearer impact on work, Japan relevance, or beginner understanding.
-- If a main topic from the previous week is still strong this week, do not automatically make it a main topic again.
-- Prefer showing readers new movement when a different topic can better explain what changed this week.
-- However, a previous main topic may return as a main topic when at least 2 of the following 4 conditions are met:
-  - a major change for general users
-  - Japan availability or Japan rollout progress
-  - pricing change
-  - a clear work or job-impact change
-- Start with this `2 of 4` rule for repeated main topics and adjust later only if it feels too loose in real weekly operation.
-- If a repeated topic does not clear the threshold, treat it as a continuing background topic or a short supplement instead of forcing it into the main three.
+## 7. 補足候補のルール
 
-## Supplement Candidate Rule
+補足候補は、通常週なら `1〜2本まで` を原則にします。
 
-- Keep supplement candidates limited to `1 to 2` items in a normal week.
-- Use supplement candidates for topics that are worth knowing but are not strong enough for the main 3.
-- Official previews, official teasers, upcoming release notices, and scheduled event announcements can be included as supplement candidates when they help readers prepare for next week.
-- Do not treat rumors or weakly sourced predictions as supplement candidates.
-- When a supplement is a preview or announcement of something not yet released, label it clearly as `予告`, `先行公開`, or `まだ様子見` rather than writing it like a completed launch.
+### 補足候補に入れてよいもの
 
-It is fine to use light internal structures such as `PREP`, `SDS`, or `Why / What / How`, but do not force visible formulas onto the article.
+- 主役3本には入らないが知っておく価値がある話
+- 次週に影響しそうな公式予告
+- 公式の preview、teaser、予定発表
 
-## Style Tuning
+### 補足候補に入れないもの
 
-- Preserve facts and importance ordering.
-- Focus on readability rather than adding new claims.
-- Keep a news-article sense of structure, but soften stiff wording.
-- Do not hide the main takeaway until the end.
-- Headings alone should let the reader roughly follow the argument.
+- 根拠の弱い噂
+- 中身の薄いデモ
+- 日本や仕事との接点が見えにくい話
 
-## Gentle Explanation Mode
+### 補足候補の書き方
 
-Use `やさしい解説` only for difficult concepts inside the article, not for writing the whole article.
+まだ公開前・限定公開・発表前の話は、次のように明記します。
 
-When using it:
+- `予告`
+- `限定公開`
+- `まだ様子見`
 
-- first sort a one-line explanation
-- note where a beginner may get stuck
-- note what remains vague
-- choose examples or comparisons that help
+完成済みの一般公開と同じ温度で書かないようにします。
 
-Useful focus areas:
+## 8. 記事の基本構成
 
-- model-name differences
-- agent concepts
-- regulation and safety topics
-- Japan rollout distance
-- work and job-change relevance
-- the difference between launch-stage and real operational use
+毎週の記事は、原則として次の順で作ります。
 
-## Naming and Reading Rules
+1. タイトル
+2. 30秒要約
+3. 今週の重要トピック3本
+4. 各トピック本文
+5. 日本での導入・活用ポイント
+6. 仕事・転職へのヒント
+7. 2枚目のインフォグラフィック
+8. まだ様子見の話
+9. 今週のひとこと
 
-- In article text, do not add furigana to `Claude`, `Sakana Fugu`, `Grok`, or `xAI`.
-- Add furigana to model names when helpful, such as `Claude Sonnet 5（ソネット5）` and `Claude Fable 5（フェイブル5）`.
+## 9. 各トピック本文で入れること
 
-## Infographic Rules
+各トピックでは、できるだけ自然に次を入れます。
 
-### Core Direction
+- 何が起きたか
+- なぜ重要か
+- 初心者向けのかみ砕き
+- 日本との関係
+- 必要なら仕事との関係
 
-- Make separate graphics for separate sections or tightly related section groups.
-- Do not compress the whole article into a single poster unless a tightly integrated overview truly helps.
-- Use a fixed wide landscape aspect ratio for every weekly infographic in this series.
+## 10. 日本・仕事セクションの扱い
 
-### Visual System
+`日本での導入・活用ポイント` と `仕事・転職へのヒント` は、本文では別セクションとして残します。
 
-- Treat `C:\Users\sweet\OneDrive\画像\スクリーンショット\スクリーンショット 2026-07-04 181739.png` as the mood reference for color, spacing, white panels, and gentle magazine-like tone, not as a layout to copy directly.
-- Keep the core style consistent across weeks:
-  - pale aqua, soft blue-green, or soft off-white backgrounds
-  - white rounded information panels
-  - dark gray text
-  - muted blue-green support lines
-  - only a small set of accent colors such as soft pink-red, pale yellow, soft blue, or blue-green
+ただし、インフォグラフィックでは内容が近い週に限り、1枚に統合してよいです。
 
-### Layout and Density
+## 11. 文体ルール
 
-- Prioritize `1 graphic = 1 main message`.
-- Allow one graphic to carry multiple closely related blocks when that improves weekly readability.
-- Prefer card-based layouts with generous whitespace and a clear reading flow from left to right, then top to bottom.
-- Use small icons, arrows, numbering, or soft cloud-like accents only when they improve comprehension.
-- Each infographic should make the article's big idea understandable on its own.
-- Include enough information to convey the weekly takeaway, but do not turn the graphic into a wall of text.
+- 高校生でも読める自然な日本語
+- 上から目線にしない
+- 1文を長くしすぎない
+- 事実と解釈を混ぜすぎない
+- 専門用語は消さない
+- ただし、初見読者が止まりやすい言葉には短い補足をつける
 
-### Graphic Copy
+## 12. やさしい解説ルール
 
-- Try to show not only `what happened` but also `why it matters`.
-- Prefer short headings, short phrases, and one- to two-sentence blocks over paragraph text.
-- Keep technical terms short and readable.
-- If a term is hard for beginners, add a tiny clarification, katakana reading, or intuitive label rather than a long explanation.
-- It is acceptable to place a final `今回の結論`, `重要ポイント`, or `まとめ` band at the bottom when it strengthens the meaning.
+難しい話題は、本文全体を幼くするのではなく、必要な場所だけやさしくかみ砕きます。
 
-### Default Graphic Types
+### 基本
 
-- comparison
-- timeline
-- impact flow
-- point summary
-- term explainer
-- role-sharing diagram
-- combined weekly overview cards
+- 一言説明を先に考える
+- どこで初心者が止まりやすいかを整理する
+- 具体例か、身近なたとえを1つ入れる
+- 重要性も一緒に伝える
 
-### Avoid
+### 特にやさしくする対象
 
-- dense poster-style compositions
-- tiny text
-- overly cute decoration
-- slide-deck stiffness
-- too many colors
-- article sentences pasted into boxes
-- layouts where the main takeaway is hard to identify
+- モデル名の違い
+- エージェント
+- マルチエージェント
+- 規制や安全性
+- 日本導入との距離感
+- 発表段階と実運用段階の違い
 
-## Notion Template
+### 言い方の例
 
-Use the following as the default Notion template unless there is a clear reason to adjust it.
+- `agent（エージェント：自分で段取りを考えて進めるAI）`
+- `規制（自由に使えないようにするルール）`
 
-### Title
+必要なら、日常の物や役割分担のたとえを使います。
 
-- Format: `YYYY-MM-DD AI週刊まとめ`
+## 13. ふりがな・表記ルール
 
-### Default Order
+### ふりがなを付けないもの
 
-1. `タイトル`
-2. `30秒要約`
-3. `今週の重要トピック3本`
-4. `各トピック本文`
-5. `日本での導入・活用ポイント`
-6. `仕事・転職へのヒント`
-7. `2枚目のインフォグラフィック`
-8. `まだ様子見の話`
-9. `今週のひとこと`
+- Claude
+- Sakana Fugu
+- Grok
+- xAI
 
-### Placement Rules
+### モデル名で必要に応じて付けるもの
 
-- Make `30秒要約` readable on its own in about 3 to 5 short paragraphs.
-- Place the first infographic directly under `今週の重要トピック3本`.
-- In each topic body, naturally include:
-  - `何が起きたか`
-  - `なぜ重要か`
-  - `初心者向けのかみ砕き`
-  - `日本との関係`
-- Keep `日本での導入・活用ポイント` and `仕事・転職へのヒント` as separate body sections even when they are visually grouped in an infographic.
-- Place the second infographic near `日本での導入・活用ポイント` or `仕事・転職へのヒント`.
-- Treat graphics as support for the article, not as replacements for the body text.
+- Claude Sonnet 5（ソネット5）
+- Claude Fable 5（フェイブル5）
 
-### Notion Formatting
+### そのほか
 
-- Prefer short and clear headings.
-- Use normal paragraphs first.
-- Use bullets only where list structure really helps.
-- Avoid overly long bullet lists.
-- It is fine to add one short line before or after an image explaining what the figure helps the reader understand.
-- Avoid awkward empty space in the Notion flow.
+- 英語名は、初心者が読みづらいときだけ補助する
+- 毎回くどく繰り返さない
 
-### Notion DB Defaults
+## 14. Markdown / Notion 整形ルール
 
-Keep the default properties minimal unless the user asks to expand them:
+Notion貼り付け用では、次の記法を基本にします。
 
-- `タイトル`
-- `URL`
-- `カテゴリ`
-- `状態`
-- `メモ`
-- `保存日`
+- `# タイトル`
+- `## 大見出し`
+- `### 小見出し`
+- `**結論**`
+- 箇条書き `-`
+- 表 `| |`
+- 区切り線 `---`
 
-For the `メモ` field, write a one-line weekly takeaway that helps the user remember the week quickly.
+### 見せ方の基本
 
-### Final Paste Version
+- 各大セクションの最初に、必要なら `**結論**` を1行入れる
+- 章の切り替わりでは `---` を使って迷子になりにくくする
+- 長い列挙は、文のままにせず箇条書きへ分ける
+- 画像の前後に、短い説明を1行添えてよい
 
-When asked for a `Notion貼り付け用の完成版`, output the article in this template order and make it readable as-is when pasted into Notion.
+## 15. Notion記事テンプレ
+
+### タイトル形式
+
+`YYYY-MM-DD AI週刊まとめ`
+
+### 本文順
+
+1. タイトル
+2. 30秒要約
+3. 今週の重要トピック3本
+4. 各トピック本文
+5. 日本での導入・活用ポイント
+6. 仕事・転職へのヒント
+7. 2枚目のインフォグラフィック
+8. まだ様子見の話
+9. 今週のひとこと
+
+### DB項目の基本
+
+- タイトル
+- URL
+- カテゴリ
+- 状態
+- メモ
+- 保存日
+
+### メモ欄
+
+メモ欄には、その週を一言で思い出せる短い要約を入れます。
+
+## 16. インフォグラフィック共通ルール
+
+### 基本方針
+
+- 毎回横長固定
+- やさしい情報誌・雑誌インフォグラフィック風
+- 淡い水色・淡い青緑・白パネル基調
+- 1図版 = 1メッセージを基本にする
+- 文字を詰め込みすぎず、図だけでも大意が分かるようにする
+
+### 見た目の共通点
+
+- 白い角丸パネル
+- 濃いグレーの文字
+- やわらかい青緑の補助線
+- 差し色は、やわらかい黄色・赤・青緑を最小限
+
+### 参考イメージ
+
+参考画像の雰囲気は使ってよいですが、構図までそのまま真似しません。
+毎回の記事内容に合わせて、説明しやすい配置へ組み替えます。
+
+## 17. 図版枚数の原則
+
+- 通常週は `2枚` を基本にする
+- 情報量が多い週だけ `3〜4枚` まで拡張してよい
+- 理由なく枚数を増やさない
+
+### 標準の2枚構成
+
+1. 今週の重要ニュース整理
+2. 日本での導入・活用ポイント + 仕事・転職へのヒント
+
+## 18. 図版文言ルール
+
+図版では、本文をそのまま短く貼るのではなく、図で理解しやすい言葉へ言い換えます。
+
+### 必ず意識すること
+
+- 何が起きたか
+- なぜ重要か
+- 何が変わるか
+- 何がまだ様子見か
+
+### 文言の対象
+
+- タイトル
+- 導入要約
+- パネル見出し
+- 中央図ラベル
+- 補足枠
+- 総括帯
+
+## 19. 今週だけの指示の扱い
+
+次のような内容は、原則 `guide.md` ではなく週次メモに置きます。
+
+- 今回だけの主役候補
+- 今回だけの比較軸
+- 今回だけ強調したい企業
+- 今週だけの図版枚数変更
+- 一時的なたとえ
+
+## 20. 見直し時のチェック
+
+### 記事本文
+
+- 結論が後ろに隠れていないか
+- 主役3本の納得感があるか
+- 日本との関係が見えるか
+- 仕事・学習との関係が見えるか
+- 様子見の話を持ち上げすぎていないか
+
+### 図版
+
+- 図だけで大意がつかめるか
+- 文字を小さくしすぎていないか
+- 前回図版の言い換えだけで終わっていないか
+- 構図が記事の理解に合っているか
+
+## 21. 運用方針
+
+- 長期ルールはこの `guide.md` に集約する
+- 週次判断は `weekly-brief` や `weeks/` 配下へ置く
+- 2〜3週運用してから、必要ならルールを見直す
+- 共通ルールとAI週刊記事専用ルールを混ぜすぎない
