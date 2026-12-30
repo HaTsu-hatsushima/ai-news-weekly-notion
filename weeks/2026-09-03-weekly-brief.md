@@ -54,3 +54,11 @@
 - Main topics: complete
 - Article draft: complete
 - Notion-ready draft: complete
+
+## 最終確定情報（現行原稿との照合）
+
+- Notion用原稿：`2026-09-03-notion-ready.md`
+- 原稿指定の図版2枚（infographics/）：
+  1. `2026-09-03  AI週刊まとめ 1-1.png`
+  2. `2026-09-03  AI週刊まとめ 2.png`
+- 原稿と週メモの画像指定が一致。最終承認・投稿は記録から確認できず。

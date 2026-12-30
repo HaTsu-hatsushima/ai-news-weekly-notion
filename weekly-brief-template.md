@@ -1,45 +1,54 @@
-# AI Weekly Article Weekly Brief Template
+# AI週刊記事 週メモ
 
-Use this file as a temporary container for week-specific execution notes. Do not promote items here into long-lived rules unless they remain useful across multiple weeks.
+## Week｜基本情報
 
-## Week
+- 号の日付・読む予定日：
+- 形式（通常号／特別編）・収集期間：
+- 今週の核心と読者にとっての意味：
+- 特別編の理由・通常と変える点（該当時）：
 
-- Date:
-- Target reading day:
+## 候補と選定
 
-## This Week's Core
+| 番号 | 発表日・発表元・話題 | 提供段階・日本での利用 | 主役／補足／見送りと理由 |
+| --- | --- | --- | --- |
+| 1 | | | |
 
-- Main weekly takeaway:
-- Why this week mattered:
+- 主役の掲載順・補足：
+- 前週と同じ主役がある場合の根拠（ガイド第6節の4条件から該当するものを2つ以上）：
+- 日本との関係・仕事や転職へのヒント：
+- 初心者が迷う点・様子見の点：
 
-## Main Topic Candidates
+## 掲載する出典の確認
 
-1.
-2.
-3.
+| 候補番号 | 公式発表／報道など・URL | 確認担当・日付 | ページ表示 | 本文との照合・保留点 |
+| --- | --- | --- | --- | --- |
+| 1 | | | 未確認 | 未確認 |
 
-## This Week's Priority Angles
+他の担当者による確認と自分の再閲覧を分けて記録。数字・日付・提供条件は原文と照合する。
 
-- Japan relation:
-- Work or job-change relation:
-- Beginner confusion points:
-- Wait-and-see points:
+## 今週だけの指示と当初案
 
-## This Week's Graphic Plan
+- 用語集にない読み・読みを付けない語・特別な表記：
+- 今週の重点・比較・今回限りの例外：
+- 図版の予定枚数・各図の役割と配置：
+- 担当の変更・投稿範囲：
 
-- Number of graphics:
-- Graphic 1 role:
-- Graphic 2 role:
-- Any week-only layout choice:
+## Progress｜制作進捗
 
-## This Week's Naming Notes
+- [ ] 候補整理・主役選定（主役の承認状況と日付：未確認）
+- [ ] 30秒要約・構成案・下書き
+- [ ] 出典照合・推敲・表記確認・Notion用整形
+- [ ] 本文確定後の図版制作
+- [ ] [ガイド第20節](guide.md#20-見直し時のチェック)の完成確認（未確認事項があれば下に記録）
 
-- Terms with furigana:
-- Terms without furigana:
-- Any special wording choice for this week:
+## 最終確定情報
 
-## Drop After This Week
+差し替え時は当初案を残してこの欄を更新する。採用版が決まっても、承認・投稿は別に確認する。
 
-- Temporary emphasis:
-- Topic-specific comparisons:
-- Prompt wording that should not become a permanent rule:
+- 採用した構成・本数：
+- Notion用原稿：
+- 採用図版の枚数・挿入先・実ファイル名（1枚につき1行）：
+- 投稿用コピーとの対応・旧版との違い：
+- 最終承認（未確認／確認待ち／承認済み・日付）：
+- Notion投稿（未確認／未投稿／投稿済み・日付／対象外）：
+- 修正内容・未確認事項・次号への引き継ぎ：
