@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI週刊記事ライター"
+  short_description: "初心者向けAI週刊記事のニュース選定・執筆・出典照合・Notion原稿と図版の制作"
+  default_prompt: "Use $ai-news-article-writer to draft this week's AI news article following the current project guide."
