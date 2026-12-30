@@ -7,10 +7,10 @@
 
 ## このフォルダで使う主なファイル
 
-- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\README.md`
-- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\guide.md`
-- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\weekly-brief-template.md`
-- `C:\Users\sweet\codex-projects\ai-weekly-article-repo\weeks\`
+- `C:\Users\sweet\projects\ai-weekly-article-repo\README.md`
+- `C:\Users\sweet\projects\ai-weekly-article-repo\guide.md`
+- `C:\Users\sweet\projects\ai-weekly-article-repo\weekly-brief-template.md`
+- `C:\Users\sweet\projects\ai-weekly-article-repo\weeks\`
 
 ## 役割分担
 
